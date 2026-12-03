@@ -14,7 +14,7 @@
 
 *Faculté des Sciences de Sfax — Département d'Informatique et des Communications*
 *Apprentissage profond · I2 · 2026–2027*
-
+ 
 </div>
 
 ---
